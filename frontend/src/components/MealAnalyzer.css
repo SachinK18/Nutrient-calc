@@ -1,0 +1,108 @@
+.meal-analyzer-container {
+    margin-top: 1rem;
+}
+
+.upload-area {
+    border: 2px dashed #bdc3c7;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.select-image-btn, .analyze-meal-btn {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    width: 100%;
+}
+
+.select-image-btn {
+    background-color: #2980b9;
+}
+
+.analyze-meal-btn:disabled {
+    background-color: #95a5a6;
+    cursor: not-allowed;
+}
+
+.file-name {
+    margin-top: 10px;
+    margin-bottom: 0;
+    color: #7f8c8d;
+    font-style: italic;
+    font-size: 0.8rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.result-wrapper {
+    margin-top: 1.5rem;
+    min-height: 100px; /* Reserve space for results */
+    position: relative;
+}
+
+.results-area {
+    width: 100%;
+    text-align: left;
+    padding: 15px;
+    background-color: #f8f9fa;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.food-name {
+    text-align: center;
+    color: #2c3e50;
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+.nutrient-list {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nutrient-list li {
+    padding: 8px;
+    margin-bottom: 5px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    border-left: 3px solid #3498db;
+}
+
+.error-message {
+    color: #e74c3c;
+    font-weight: 600;
+    text-align: center;
+    padding: 10px;
+    background-color: #fbe9e7;
+    border: 1px solid #ffab91;
+    border-radius: 8px;
+    font-size: 0.9rem;
+}
+
+.loader {
+    border: 5px solid #f3f3f3;
+    border-top: 5px solid #3498db;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    animation: spin 1s linear infinite;
+    margin: 20px auto;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}

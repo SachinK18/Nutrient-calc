@@ -1,0 +1,80 @@
+.dashboard-container {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    padding: 2.5rem;
+    background-color: #f4f7f6;
+    flex-wrap: wrap; /* Allows cards to wrap on smaller screens */
+}
+
+.dashboard-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    width: 100%;
+    max-width: 320px;
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.avatar-small, .icon-small-green {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    font-weight: 600;
+    flex-shrink: 0;
+}
+
+.avatar-small {
+    background-color: #4a90e2;
+    color: white;
+}
+
+.icon-small-green {
+    background-color: #e0f2f1; /* Light green background */
+    color: #00796b; /* Darker green icon */
+}
+
+.card-title {
+    font-weight: 600;
+    font-size: 1.1rem;
+    color: #2c3e50;
+}
+
+.card-subtitle {
+    font-size: 0.9rem;
+    color: #7f8c8d;
+}
+
+.card-description {
+    margin-top: 1rem;
+    margin-bottom: 0;
+    color: #555;
+}
+
+.card-button {
+    margin-top: 1rem;
+    width: 100%;
+    background-color: #e0e0e0;
+    color: #060606;
+    border: none;
+    padding: 0.7rem;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: not-allowed;
+}
